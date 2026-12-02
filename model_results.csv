@@ -1,0 +1,5 @@
+﻿Модель,CV macro F1,Test macro F1,Параметры
+LightGBM,0.9325669832627064,0.9242340899803219,"{'subsample': 1.0, 'num_leaves': 50, 'n_estimators': 250, 'min_child_samples': 10, 'max_depth': -1, 'learning_rate': 0.1, 'colsample_bytree': 1.0, 'class_weight': 'balanced'}"
+CatBoost,0.9270293618044696,0.9189887010168809,"{'learning_rate': 0.1, 'l2_leaf_reg': 7, 'iterations': 500, 'depth': 4, 'auto_class_weights': 'SqrtBalanced'}"
+RandomForest,0.9223170103269068,0.915306369244921,"{'n_estimators': 250, 'min_samples_split': 2, 'min_samples_leaf': 2, 'max_features': 'sqrt', 'max_depth': 18, 'class_weight': 'balanced'}"
+Bagging,0.9122697560897218,0.8932123786131612,"{'n_estimators': 50, 'max_samples': 0.5, 'max_features': 0.7, 'estimator__min_samples_leaf': 2, 'estimator__max_depth': 10}"
